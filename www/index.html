@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rust + WebAssembly Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Rust in the Browser!</h1>
+
+  <p>
+    <label>Name: <input id="name" type="text" value="World" /></label>
+    <button id="greet">Greet</button>
+  </p>
+
+  <p>
+    <label>Fibonacci of <input id="n" type="number" value="10" min="0" max="50"/></label>
+    <button id="calc">Calculate</button>
+    <span id="result"></span>
+  </p>
+
+  <p>
+    <button id="calc_obj">Use Calculator Object</button>
+    <span id="calc_result"></span>
+  </p>
+
+  <script type="module" src="index.js"></script>
+</body>
+</html>
